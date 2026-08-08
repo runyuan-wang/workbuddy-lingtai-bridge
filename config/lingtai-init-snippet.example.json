@@ -1,0 +1,19 @@
+{
+  "mcp": {
+    "workbuddy_bridge": {
+      "type": "stdio",
+      "command": "/absolute/path/to/target/runtime/python",
+      "args": [
+        "-m",
+        "workbuddy_lingtai_bridge",
+        "--role",
+        "lingtai",
+        "--spool",
+        "/absolute/path/to/target/agent/workbuddy_bridge/spool"
+      ],
+      "env": {
+        "PYTHONPATH": "/absolute/path/to/target/agent/workbuddy_bridge/package/src"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "workbuddy-lingtai-bridge": {
+      "command": "/absolute/path/to/target/runtime/python",
+      "args": [
+        "-m",
+        "workbuddy_lingtai_bridge",
+        "--role",
+        "workbuddy",
+        "--spool",
+        "/absolute/path/to/target/agent/workbuddy_bridge/spool"
+      ],
+      "env": {
+        "PYTHONPATH": "/absolute/path/to/target/agent/workbuddy_bridge/package/src"
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "archive": "workbuddy-lingtai-bridge-macos-v0.1.0.zip",
+  "files": [
+    {
+      "mode": "0644",
+      "path": "ARCHITECTURE.md",
+      "sha256": "1b1e0c0f59bc1f05e30dffc0df3991dac225e9ed5467e7e0ac14aa7f851457f9"
+    },
+    {
+      "mode": "0644",
+      "path": "CHANGELOG.md",
+      "sha256": "e71e542f672dfba1d3bee1ae60cf79730c5ba7cfab1316fe260a83eb1a89f8a5"
+    },
+    {
+      "mode": "0644",
+      "path": "CONTRIBUTING.md",
+      "sha256": "261a45ecbd83af0c685ed989ed5d3702906449f593cc8c99f7b36a6671ecfe62"
+    },
+    {
+      "mode": "0644",
+      "path": "LICENSE",
+      "sha256": "51a26891ae55f3eabb8522c6afb732cdf9b11303ee6f011caf08f2b5c2277a55"
+    },
+    {
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "3af50cbbad08e46c57c32f0c34ff0f4c4e070f35fc211c28c12122f587470392"
+    },
+    {
+      "mode": "0644",
+      "path": "SECURITY.md",
+      "sha256": "ad8da435d97e1df3d49f1baee73b7ef431162d1035fd857ab50daeaa05758547"
+    },
+    {
+      "mode": "0644",
+      "path": "config/lingtai-init-snippet.example.json",
+      "sha256": "3bbb307247c3e5134f3b0037eeff6910090aad7cf2ec54612154aefde034bef2"
+    },
+    {
+      "mode": "0644",
+      "path": "config/lingtai-mcp-registry.example.jsonl",
+      "sha256": "517d4e5471b6efc27d2ca10cddba4b83f603f58d07ad08d44157a8a47965bda6"
+    },
+    {
+      "mode": "0644",
+      "path": "config/workbuddy.mcp.example.json",
+      "sha256": "95ebd820707438ecea85aace1337d11c60d631e09592ef3a4a2af6af816a52a5"
+    },
+    {
+      "mode": "0755",
+      "path": "install-macos.sh",
+      "sha256": "584df375b786c51d2729a9fb8ee90eece2be1f12d4052f2745823987361a8152"
+    },
+    {
+      "mode": "0644",
+      "path": "pyproject.toml",
+      "sha256": "f42f0597c2440123d9494e78ed77225cfa350ac688a178dbd603675caaabf4cf"
+    },
+    {
+      "mode": "0755",
+      "path": "scripts/build_release.py",
+      "sha256": "17bb3d0a91a5d5e64da5c273f90f607e2817cb3078b8c21aa8cbf645b7ba9ab8"
+    },
+    {
+      "mode": "0755",
+      "path": "scripts/install_macos.py",
+      "sha256": "790d9272bf130ff9f1334cf5d3adb4f7d0932f6f5264d621e6820b883a343f05"
+    },
+    {
+      "mode": "0644",
+      "path": "src/workbuddy_lingtai_bridge/__init__.py",
+      "sha256": "b3154990529a181859b5037a9bfb7985652f2257b285e796b968c4ade1e15797"
+    },
+    {
+      "mode": "0644",
+      "path": "src/workbuddy_lingtai_bridge/__main__.py",
+      "sha256": "540fd0a5992ca535482a9d44b2e268ce3a39bb47a0576f301214afa5ef4494b9"
+    },
+    {
+      "mode": "0644",
+      "path": "src/workbuddy_lingtai_bridge/errors.py",
+      "sha256": "ea7515a92e7f066a72490131d06010f2d9efc133c91fe7e39e9e290e98e54a26"
+    },
+    {
+      "mode": "0644",
+      "path": "src/workbuddy_lingtai_bridge/jsonio.py",
+      "sha256": "fc57ad4aceb04c25fa0a1cc20df711c1b09ab026442c79e116a28f5afed5f945"
+    },
+    {
+      "mode": "0644",
+      "path": "src/workbuddy_lingtai_bridge/licc.py",
+      "sha256": "02007f058b101f2759d1702d6046a4d76db21a449581e0321da9252f6f3def3e"
+    },
+    {
+      "mode": "0644",
+      "path": "src/workbuddy_lingtai_bridge/locks.py",
+      "sha256": "9ccbbc5daab51500b93b5bc6eda22446ca162380197dc9a34d0f03f86a88982c"
+    },
+    {
+      "mode": "0644",
+      "path": "src/workbuddy_lingtai_bridge/safety.py",
+      "sha256": "37630eef01f284858a57a4e62682016676214d1223a1021b40ae7fab6bf7ec4d"
+    },
+    {
+      "mode": "0644",
+      "path": "src/workbuddy_lingtai_bridge/schemas.py",
+      "sha256": "1ee4f640210028fb6fb6a62bb3d3265a8fbd07103df6f22d64a1619a813eb86c"
+    },
+    {
+      "mode": "0644",
+      "path": "src/workbuddy_lingtai_bridge/server.py",
+      "sha256": "3a4cf89047aca451b6ee43371ea020b7b92b1285e632fb2c2e640819ae51bdb2"
+    },
+    {
+      "mode": "0644",
+      "path": "src/workbuddy_lingtai_bridge/spool.py",
+      "sha256": "745f4fafd615f18b1ada4c4d6cef0468b1cd7df35751f03a5cc9eea57fd58114"
+    },
+    {
+      "mode": "0644",
+      "path": "tests/test_bridge_acceptance.py",
+      "sha256": "cb1b74212988bdfbf3c0e3d13b09b65563f1a9ab6d7d3ad4a71c6f4c6159039c"
+    },
+    {
+      "mode": "0644",
+      "path": "tests/test_installer_release.py",
+      "sha256": "86f3a13c249277f5d599fa812c78d0b13a8e66f15c6683bbfa2f921888a18b13"
+    }
+  ],
+  "sha256": "5f19ba8112a2ba0d42968a13e2e59763d047b5c426c41d76166cb08b404f3c7b"
+}
