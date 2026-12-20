@@ -67,3 +67,7 @@ Rollback restores prior config bytes and modes, removes only installer-owned ent
 ## Limits
 
 WorkBuddy proposals are not authorization. This bridge is a local same-user convenience boundary, not production-grade isolation against a malicious same-user process. It does not provide remote access, medical or security efficacy, automatic external actions, or support guarantees for every WorkBuddy edition.
+
+## License
+
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)** ([LICENSE](LICENSE), `LicenseRef-MITNC-1.0`). This is a source-available license, not OSI-approved open source. Third-party materials, separately licensed components, and rights already granted under earlier versions retain their existing terms.
